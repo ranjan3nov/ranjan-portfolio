@@ -36,14 +36,6 @@ const Hero = () => {
 
           <div className="flex flex-wrap justify-center items-center gap-6 mb-8">
             <a 
-              href="https://ranjan3nov.in/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-blue-600 hover:text-blue-700 transition-colors underline underline-offset-4"
-            >
-              Portfolio
-            </a>
-            <a 
               href="https://linkedin.com/in/ranjan3nov" 
               target="_blank" 
               rel="noopener noreferrer"

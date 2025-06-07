@@ -32,9 +32,6 @@ const Header = () => {
             <a href="#projects" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Projects
             </a>
-            <a href="https://ranjan3nov.in/" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Portfolio
-            </a>
             <Button onClick={scrollToContact} className="bg-blue-600 hover:bg-blue-700">
               Get In Touch
             </Button>
