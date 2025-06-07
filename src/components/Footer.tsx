@@ -56,14 +56,6 @@ const Footer = () => {
                 <a href="tel:+919935917682" className="block hover:text-blue-600 transition-colors">
                   +91 9935917682
                 </a>
-                <a 
-                  href="https://ranjan3nov.in/" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="block hover:text-blue-600 transition-colors"
-                >
-                  Portfolio Website
-                </a>
               </div>
             </div>
           </div>

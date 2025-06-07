@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Github, Linkedin } from 'lucide-react';
@@ -16,10 +15,10 @@ const Hero = () => {
             Alok Ranjan
           </h1>
           <h2 className="text-2xl md:text-3xl text-blue-600 font-semibold mb-4 animate-fade-in">
-            Laravel Backend Developer | REST API Specialist | Business Solutions Architect
+            Laravel Developer | API Developer
           </h2>
           <p className="text-xl text-muted-foreground mb-8 animate-fade-in">
-            1.5+ years building scalable web applications, RESTful APIs & enterprise tools
+            1.5+ years building web applications and RESTful APIs
           </p>
           
           <div className="flex flex-wrap justify-center items-center gap-4 mb-8 text-sm text-muted-foreground">

@@ -4,13 +4,13 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 const Projects = () => {
   const projects = [{
-    title: 'Enterprise Inventory System',
+    title: 'Billing Enterprise Inventory System',
     role: 'Backend + UI Lead',
     description: 'Led Full Billing & Inventory Management System',
     results: ['Multi-warehouse tracking system', 'RESTful APIs for payments/orders', 'Modular sales/vendor logic'],
     tech: ['Laravel', 'PHP', 'MySQL'],
     image: 'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600&h=400&fit=crop',
-    alt: 'Enterprise Inventory System Case Study - Alok Ranjan Laravel Portfolio'
+    alt: 'Billing Enterprise Inventory System Case Study - Alok Ranjan Laravel Portfolio'
   }, {
     title: 'Microfinance Management System',
     role: 'Full-stack Developer',
