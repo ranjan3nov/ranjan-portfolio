@@ -1,6 +1,6 @@
 # Alok Ranjan
 
-> Backend-focused full-stack developer based in India, working with Laravel, Vue.js and MySQL. Founding Engineer at Comprog Technology Pvt. Ltd., building LalajiERP, a multi-warehouse billing and inventory ERP, end to end.
+> Backend-focused full-stack developer in India (Laravel, Vue.js, MySQL) who builds software that moves Indian businesses off Tally, Excel, paper registers and WhatsApp. Founding engineer and sole developer of LalaJi ERP (https://lalajierp.com/) for distributors and wholesalers, and builder of MicroByz (https://microbyz.com/) for small money lenders.
 
 - Website: https://the-ranjan.dev/
 - GitHub: https://github.com/ranjan3nov
@@ -25,14 +25,14 @@
 
 ## Experience
 
-- Founding Engineer, Comprog Technology Pvt. Ltd. (LalajiERP). Remote, India. Jan 2026 to present. Sole developer: database design, Laravel backend (REST APIs, queues, background jobs), Inertia.js / Vue.js frontend. Designed billing, multi-warehouse inventory and stock movement workflows. Evolving the platform into a multi-tenant SaaS.
-- Software Developer (Contract), DCYPHR Digital. Remote, Sydney, Australia. Jun 2024 to May 2025. Laravel applications, Artisan commands, queued jobs, legacy refactoring, Pest test suites.
-- Code Mentor & Course Designer, HashHackCode. Remote, Chennai, India. Nov 2022 to Oct 2023. Mentored neurodiverse students; designed coding curricula.
+- Founding Engineer, Comprog Technology Pvt. Ltd. (LalaJi ERP). Remote, India. Jan 2026 to present. Sole developer (Laravel, queues and jobs, Inertia.js / Vue.js). Replaced the Tally + Excel + WhatsApp mix with one system for sales, purchase, stock, payments and GST. Live stock across godowns with low-stock alerts. Salesmen's orders and collections visible to the owner as they happen. GST billing, e-invoice, e-way bill and filing-ready reports. Tally and BUSY data import. Moving to multi-tenant SaaS.
+- Software Developer (Contract), DCYPHR Digital. Remote, Sydney, Australia. Jun 2024 to May 2025. Moved heavy work into queued jobs and Artisan commands to keep client apps fast; added Pest tests around legacy code so releases no longer relied on manual checks; kept Laravel apps structured for growth.
+- Code Mentor & Course Designer, HashHackCode. Remote, Chennai, India. Nov 2022 to Oct 2023. Mentored neurodiverse students with a focus on problem solving; designed hands-on curricula.
 
 ## Projects
 
-- LalajiERP: multi-warehouse billing and inventory ERP. Laravel, Inertia.js, Vue.js, MySQL.
-- MicroByz (https://microbyz.com/): live loan management SaaS for small lenders in India (money lenders, credit co-operatives, small MFIs). Borrowers, loan accounts, automatic EMI schedules, daily collections with field agents, cashbook and P&L. Laravel, PHP, MySQL, Vue.js.
+- LalaJi ERP (https://lalajierp.com/): live ERP for FMCG distributors, wholesalers and dairy brands. One place for GST billing, POS, multi-godown stock and field sales, so owners know today's sales, stock and collections without calling anyone. Laravel, Inertia.js, Vue.js, MySQL.
+- MicroByz (https://microbyz.com/): live loan management SaaS for money lenders, credit co-operatives and small MFIs in India. Replaces the register + spreadsheet + WhatsApp book: schedules correct themselves after late or short payments, agents record collections on their phone for owner approval, arrears surface early. Laravel, PHP, MySQL, Vue.js.
 
 ## Skills
 
