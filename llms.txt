@@ -6,6 +6,22 @@
 - GitHub: https://github.com/ranjan3nov
 - LinkedIn: https://www.linkedin.com/in/ranjan3nov
 - Medium: https://medium.com/@ranjan3nov
+- YouTube: https://www.youtube.com/@ranjan3nov
+
+## Writing (Medium)
+
+- [New sites on the existing Lightsail](https://medium.com/@ranjan3nov/new-sites-on-the-existing-light-sail-7b64d2589dd1) (Sep 2025)
+- [Troubleshooting "502 Bad Gateway" for PHP/Nginx](https://medium.com/@ranjan3nov/troubleshooting-502-bad-gateway-error-for-php-nginx-b4f0148ad649) (Apr 2025)
+- [Setting up a CI/CD pipeline](https://medium.com/@ranjan3nov/setting-up-ci-cd-pipeline-7674fed3aa20) (Apr 2025)
+- [Common response methods in the Laravel HTTP Client](https://medium.com/@ranjan3nov/common-response-methods-available-laravel-http-client-149a58c21b71) (Apr 2025)
+- [AWS Lightsail: Laravel production server setup](https://medium.com/@ranjan3nov/aws-lightsail-laravel-production-server-setup-bitnami-nginx-security-1e65114fc5e0) (Apr 2025)
+
+## Videos (YouTube)
+
+- [LifeLine: connecting patients with verified blood donors (SIH project)](https://www.youtube.com/watch?v=eJ5rK79sMEE) (Sep 2025)
+- [JavaScript map() explained simply](https://www.youtube.com/watch?v=A7afXpBpb8E) (Jan 2024)
+- [Basics of loops in PHP, with examples](https://www.youtube.com/watch?v=ttDlz0xdRyA) (Feb 2023)
+- [Web project using a PHP Excel library](https://www.youtube.com/watch?v=csiZSN_jG30) (Dec 2022)
 
 ## Experience
 
@@ -16,7 +32,7 @@
 ## Projects
 
 - LalajiERP: multi-warehouse billing and inventory ERP. Laravel, Inertia.js, Vue.js, MySQL.
-- Microfinance Management System: loans, borrowers, repayments, loan lifecycle. Laravel, PHP, MySQL, Vue.js.
+- MicroByz (https://microbyz.com/): live loan management SaaS for small lenders in India (money lenders, credit co-operatives, small MFIs). Borrowers, loan accounts, automatic EMI schedules, daily collections with field agents, cashbook and P&L. Laravel, PHP, MySQL, Vue.js.
 
 ## Skills
 
