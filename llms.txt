@@ -1,0 +1,35 @@
+# Alok Ranjan
+
+> Backend-focused full-stack developer based in India, working with Laravel, Vue.js and MySQL. Founding Engineer at Comprog Technology Pvt. Ltd., building LalajiERP, a multi-warehouse billing and inventory ERP, end to end.
+
+- Website: https://the-ranjan.dev/
+- GitHub: https://github.com/ranjan3nov
+- LinkedIn: https://www.linkedin.com/in/ranjan3nov
+- Medium: https://medium.com/@ranjan3nov
+
+## Experience
+
+- Founding Engineer, Comprog Technology Pvt. Ltd. (LalajiERP). Remote, India. Jan 2026 to present. Sole developer: database design, Laravel backend (REST APIs, queues, background jobs), Inertia.js / Vue.js frontend. Designed billing, multi-warehouse inventory and stock movement workflows. Evolving the platform into a multi-tenant SaaS.
+- Software Developer (Contract), DCYPHR Digital. Remote, Sydney, Australia. Jun 2024 to May 2025. Laravel applications, Artisan commands, queued jobs, legacy refactoring, Pest test suites.
+- Code Mentor & Course Designer, HashHackCode. Remote, Chennai, India. Nov 2022 to Oct 2023. Mentored neurodiverse students; designed coding curricula.
+
+## Projects
+
+- LalajiERP: multi-warehouse billing and inventory ERP. Laravel, Inertia.js, Vue.js, MySQL.
+- Microfinance Management System: loans, borrowers, repayments, loan lifecycle. Laravel, PHP, MySQL, Vue.js.
+
+## Skills
+
+- Languages: PHP, JavaScript, SQL, C++
+- Backend: Laravel (REST APIs, queues, jobs, Artisan commands, Sanctum)
+- Frontend: Vue.js, Inertia.js, Blade, Tailwind CSS, Bootstrap
+- Data and tools: MySQL, Git, Linux, Nginx, Pest
+
+## Education
+
+- Master of Computer Applications (MCA), Madan Mohan Malaviya University of Technology, Gorakhpur. May 2026.
+- B.Sc. Mathematics, Gurukul Kangri University, Haridwar. Jun 2024.
+
+## About this site
+
+- Built by AI (Claude) from a single prompt. Plain HTML and CSS, no JavaScript.
